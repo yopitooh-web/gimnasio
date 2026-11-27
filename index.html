@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermanos Juárez | Jumping, Funcional y Zumba en Tucumán</title>
+<meta name="description" content="Estudio de Jumping Hermanos Juárez: Jumping, Jumping Box, Tramp Fitness, Entrenamiento Funcional, Zumba y más en Las Talitas, Tucumán.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#000;--w:#fff;--y:#ffd500;--p:#e6168f;--g:#1a1a1a;--m:#b9b9b9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--k);color:var(--w);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em}
+h2{font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:.4em}
+h2 i{font-style:normal;color:var(--y)}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+section{padding:80px 0}
+.lead{color:var(--m);max-width:60ch;margin-bottom:32px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--y);color:var(--k);font-weight:700;padding:13px 24px;border-radius:50px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:scale(1.04)}
+.btn.o{background:none;color:var(--w);border:2px solid var(--w)}
+.btn.p{background:var(--p);color:var(--w)}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:#000e;backdrop-filter:blur(8px);border-bottom:2px solid var(--y)}
+header .w{display:flex;align-items:center;gap:18px;height:60px}
+.logo{font-family:Anton;font-size:1.3rem;text-decoration:none;color:var(--y);white-space:nowrap}
+nav{display:flex;gap:18px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{text-decoration:none;font-weight:500;white-space:nowrap;color:var(--m)}
+nav a:hover{color:var(--y)}
+/* hero */
+.hero{position:relative;min-height:88vh;display:grid;align-items:end;padding:0;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.45)}
+.hero .w{position:relative;padding-bottom:64px;padding-top:120px}
+.hero h1{font-size:clamp(3.2rem,12vw,8rem);text-transform:uppercase}
+.hero h1 span{color:var(--y);display:block}
+.hero h1 em{font-style:normal;color:var(--p)}
+.hero p{max-width:48ch;font-size:1.2rem;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.band{background:var(--y);color:var(--k);overflow:hidden;white-space:nowrap;padding:12px 0;font-family:Anton;font-size:1.4rem}
+.band div{display:inline-block;animation:run 28s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{border-radius:18px;border:3px solid var(--y);transform:rotate(2deg)}
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{background:none;color:var(--w);border:2px solid #444;padding:7px 18px;border-radius:40px;cursor:pointer;font:500 .95rem Barlow}
+.tabs button[aria-pressed=true]{background:var(--y);color:var(--k);border-color:var(--y)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:var(--g);border-radius:16px;padding:22px;border-top:4px solid var(--y)}
+.card.pk{border-top-color:var(--p)}
+.card h3{font-size:1.6rem;margin-bottom:6px}
+.card p{color:var(--m);font-size:.98rem}
+.tag{display:inline-block;background:var(--k);border:1px solid #444;border-radius:20px;padding:1px 12px;font-size:.82rem;margin:10px 6px 0 0}
+.bar{height:8px;background:#333;border-radius:8px;margin-top:14px;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--p)}
+.prof{text-align:center}
+.mono{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:2rem Anton}
+.star{border:2px solid var(--y);background:linear-gradient(160deg,#2a2400,var(--g))}
+/* events */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid #333}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th{background:var(--y);color:var(--k);text-align:left;padding:12px 16px;font-weight:700}
+td{padding:14px 16px;border-top:1px solid #2a2a2a}
+tr.past{opacity:.4}
+tr:not(.past):hover td{background:#141414}
+.date{font:1.6rem/1 Anton;color:var(--y);white-space:nowrap}
+.date small{display:block;font:500 .8rem Barlow;color:var(--m)}
+.next{background:var(--p);border-radius:16px;padding:20px 24px;margin-bottom:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.next b{font:1.7rem Anton}
+/* exercises */
+.ex details{background:var(--g);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+.ex summary{cursor:pointer;font:1.35rem Anton;list-style:none;display:flex;justify-content:space-between}
+.ex summary::after{content:"+";color:var(--y)}
+.ex details[open] summary::after{content:"–"}
+.ex p{color:var(--m);margin-top:8px}
+/* plans */
+.price{font:2.4rem Anton;color:var(--y);margin:8px 0}
+.card ul{padding-left:18px;color:var(--m);margin-bottom:16px}
+/* gallery */
+.gal{columns:3 240px;gap:12px}
+.gal img{width:100%;margin-bottom:12px;border-radius:12px;cursor:zoom-in;transition:transform .2s}
+.gal img:hover{transform:scale(1.02)}
+#lb{position:fixed;inset:0;background:#000e;display:none;place-items:center;z-index:50;cursor:zoom-out;padding:20px}
+#lb.on{display:grid}
+#lb img{max-height:92vh;border-radius:10px}
+/* forms */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:14px}
+label{font-weight:500;display:grid;gap:5px}
+input,select,textarea{background:var(--g);border:2px solid #333;color:var(--w);padding:12px 14px;border-radius:10px;font:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--y);outline:0}
+.res{font:1.5rem Anton;color:var(--y);min-height:2.2em}
+.soc{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.soc a{display:flex;align-items:center;gap:8px;padding:11px 18px;border-radius:40px;text-decoration:none;font-weight:700;color:#fff}
+.wa{background:#25d366;color:#000!important}.ig{background:linear-gradient(45deg,#f9a825,#e6168f,#7b2ff7)}.tk{background:#fff;color:#000!important;box-shadow:3px 3px 0 #25f4ee,-3px -3px 0 #fe2c55}
+iframe{width:100%;height:320px;border:0;border-radius:16px;filter:grayscale(.3)}
+footer{border-top:2px solid var(--y);padding:30px 0;text-align:center;color:var(--m);font-size:.9rem}
+.fab{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25d366;color:#000;display:grid;place-items:center;z-index:30;box-shadow:0 4px 18px #0008}
+.fab svg{width:32px;height:32px}
+.alt{background:var(--g)}
+.alt .card,.alt details{background:#000}
+@media(max-width:760px){.about,.two{grid-template-columns:1fr}section{padding:56px 0}.about img{transform:none}}
+@media(prefers-reduced-motion:reduce){.band div{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="s-wa" viewBox="0 0 24 24"><path d="M12 2.500a9.500 9.500 0 00-8.100 14.400L2.500 21.500l4.700-1.300A9.500 9.500 0 1012 2.500z"/><path d="M8.800 8c0 3.700 3.500 7.200 7.200 7.200l.9-1.800-2.200-1-.9.900a5 5 0 01-2.600-2.600l.9-.9-1-2.200z"/></symbol>
+<symbol id="s-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".6"/></symbol>
+<symbol id="s-tk" viewBox="0 0 24 24"><path d="M14 3v11.500a3.800 3.800 0 11-3.800-3.800M14 3c.4 2.600 2 4.200 5 4.400"/></symbol>
+<symbol id="s-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.200 7-12a7 7 0 10-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+</defs></svg>
+
+<header><div class="w">
+<a class="logo" href="#top">HERMANOS JUÁREZ</a>
+<nav aria-label="Secciones"><a href="#clases">Clases</a><a href="#profes">Profes</a><a href="#eventos">Eventos</a><a href="#ejercicios">Ejercicios</a><a href="#planes">Planes</a><a href="#galeria">Fotos</a><a href="#unite">Sumate</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero">
+<img src="img/foto1.jpg" alt="Grupo de alumnas del estudio posando junto a los trampolines">
+<div class="w">
+<h1>Saltá. Entrená.<span>Sentite increíble.</span></h1>
+<p>Jumping, Jumping Box, Tramp Fitness, Entrenamiento Funcional y Zumba en Las Talitas, Tucumán. Más que un entrenamiento, una familia.</p>
+<div class="cta"><a class="btn" href="#unite">Quiero unirme</a><a class="btn o" href="#clases">Ver clases</a></div>
+</div></div>
+<div class="band" aria-hidden="true"><div id="band"></div></div>
+
+<section id="sobre"><div class="w about">
+<div><h2>Somos <i>familia</i> que se mueve</h2>
+<p class="lead" style="margin-bottom:16px">El Estudio de Jumping Hermanos Juárez nació para que entrenar sea algo que ganas de hacer. Sede oficial Tucumán de Jumping Box, con instructores oficiales y clases para todas las edades y niveles.</p>
+<p style="color:var(--m)">Disciplina, constancia y resultados, siempre con buena música, buena onda y un grupo que te espera.</p></div>
+<img src="img/foto6.jpg" alt="Alumnas con la remera de Tramp Fitness y trampolines de colores" loading="lazy">
+</div></section>
+
+<section id="clases" class="alt"><div class="w">
+<h2>Nuestras <i>clases</i></h2>
+<p class="lead">Elegí la que más te guste, o probá varias. Si no sabés por dónde empezar, escribinos y te orientamos.</p>
+<div class="tabs" id="ctabs" role="group" aria-label="Filtrar clases"></div>
+<div class="grid" id="clases-g"></div>
+</div></section>
+
+<section id="profes"><div class="w">
+<h2>Tus <i>profes</i></h2>
+<div class="grid" id="profes-g"></div>
+</div></section>
+
+<section id="eventos" class="alt"><div class="w">
+<h2>Próximos <i>eventos</i></h2>
+<div class="next" id="next" hidden></div>
+<div class="tabs" id="etabs" role="group" aria-label="Filtrar eventos"></div>
+<div class="tw"><table><thead><tr><th>Fecha</th><th>Evento</th><th>Tipo</th><th></th></tr></thead><tbody id="ev"></tbody></table></div>
+</div></section>
+
+<section id="ejercicios"><div class="w ex">
+<h2>Entrenamiento <i>funcional</i></h2>
+<p class="lead">Movimientos que usás todos los días, hechos con técnica. Tocá cada ejercicio para ver cómo se hace.</p>
+<div id="ex-g"></div>
+</div></section>
+
+<section id="planes" class="alt"><div class="w">
+<h2>Planes y <i>precios</i></h2>
+<p class="lead">Consultá los valores actualizados por WhatsApp y te contestamos enseguida.</p>
+<div class="grid" id="plan-g"></div>
+</div></section>
+
+<section><div class="w two">
+<div><h2>Calculá tu <i>IMC</i></h2>
+<p class="lead">Un dato orientativo para arrancar. No reemplaza la consulta con un profesional de la salud.</p>
+<form id="imc"><label>Peso (kg)<input type="number" id="kg" min="20" max="300" step="0.1" required></label>
+<label>Altura (cm)<input type="number" id="cm" min="100" max="230" required></label>
+<button class="btn" type="submit">Calcular</button></form>
+<p class="res" id="imcr" aria-live="polite"></p></div>
+<div><h2>Videos y <i>redes</i></h2>
+<p class="lead">Mirá cómo se vive una clase: subimos videos y novedades todas las semanas.</p>
+<div class="soc" id="soc1"></div></div>
+</div></section>
+
+<section id="galeria" class="alt"><div class="w">
+<h2>Nuestra <i>gente</i></h2>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section id="unite"><div class="w two">
+<div><h2>Sumate a la <i>familia</i></h2>
+<p class="lead">Completá tus datos y te contestamos por WhatsApp para coordinar tu primera clase. Consultá por clase de prueba.</p>
+<form id="reg">
+<label>Nombre y apellido<input name="n" required autocomplete="name"></label>
+<label>Edad<input name="e" type="number" min="4" max="99" required></label>
+<label>Teléfono<input name="t" type="tel" required autocomplete="tel"></label>
+<label>Clase que te interesa<select name="c" id="rc"></select></label>
+<label>Contanos tu objetivo (opcional)<textarea name="o" rows="3"></textarea></label>
+<button class="btn" type="submit"><svg class="i"><use href="#s-wa"/></svg>Enviar por WhatsApp</button>
+</form></div>
+<div><h2>Preguntas <i>frecuentes</i></h2><div class="ex" id="faq"></div></div>
+</div></section>
+
+<section id="contacto" class="alt"><div class="w two">
+<div><h2>Encontranos</h2>
+<p class="lead">Zona Fitness, Las Talitas, Tucumán. Escribinos por WhatsApp para confirmar la dirección exacta y los horarios.</p>
+<div class="soc" id="soc2"></div>
+<a class="btn p" id="como" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Cómo llegar</a></div>
+<iframe title="Mapa de ubicación" loading="lazy" id="map"></iframe>
+</div></section>
+</main>
+
+<footer><div class="w">© 2026 Estudio de Jumping Hermanos Juárez · Tucumán, Argentina</div></footer>
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg class="i"><use href="#s-wa"/></svg></a>
+<div id="lb" role="dialog" aria-label="Foto ampliada"><img alt=""></div>
+
+<script>
+/* ===== EDITÁ ACÁ TUS DATOS ===== */
+const CFG={
+ tel:"5493816816909", ig:"https://www.instagram.com/veronica_juarez24", tk:"https://www.tiktok.com/@veronicajuarez614",
+ lugar:"Zona Fitness Las Talitas Tucumán",
+ /* cupo e inscriptos: poné números para mostrar la barra de lugares. null = no se muestra */
+ clases:[
+ {n:"Jumping",t:"jumping",d:"Cardio sobre minitrampolín con música y coreografías. Quemás calorías, tonificás piernas y glúteos y cuidás tus articulaciones porque el salto amortigua el impacto.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Jumping Box",t:"jumping",d:"Saltos sobre el trampolín combinados con golpes de boxeo. Energía, coordinación y descarga en la misma clase. Somos sede oficial Tucumán.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Tramp Fitness",t:"jumping",d:"Entrenamiento sobre trampolín con Vero Juárez: cardio, fuerza y equilibrio en una clase divertida para todos los niveles.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Power Tramp",t:"jumping",d:"La versión más intensa del trampolín: intervalos de potencia y resistencia para quienes quieren exigirse más.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Dynamic Jump",t:"jumping",d:"Sistema de jumping con rutinas dinámicas y cambios de ritmo que mantienen la clase en movimiento de principio a fin.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Zona Jumping",t:"jumping",d:"Nuestro espacio de jumping para que cualquiera pueda animarse: entrás, saltás y salís con la energía arriba.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Entrenamiento Funcional",t:"fuerza",d:"Circuitos con tu propio peso, elásticos y kettlebells para ganar fuerza, resistencia y movilidad en el día a día.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"G.A.P",t:"fuerza",d:"Glúteos, abdominales y piernas: trabajo localizado para tonificar y fortalecer el centro del cuerpo.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Fitness de Kombate",t:"fuerza",d:"Entrenamiento con movimientos de combate al ritmo de la música. Cardio, coordinación y mucha actitud.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Aeróbica",t:"baile",d:"Clase clásica de cardio con coreografías para mover todo el cuerpo y mejorar tu resistencia.",h:"Consultá horarios",cupo:null,ins:null},
+ {n:"Zumba",t:"baile",d:"Baile con ritmos latinos y mucha alegría. Con Alejandro Juárez, entrenás sin darte cuenta.",h:"Consultá horarios",cupo:null,ins:null}],
+ tabs:{todas:"Todas",jumping:"Jumping",fuerza:"Fuerza y funcional",baile:"Baile y cardio"},
+ profes:[
+ {n:"Walter Juárez",r:"Entrenamiento Funcional, Fitness de Kombate, G.A.P y Jumping Box",d:"Instructor oficial de Jumping Box y referente del entrenamiento funcional en el estudio. Exigente, motivador y siempre con la mejor onda.",star:1},
+ {n:"Verónica Juárez",r:"Jumping",d:"Instructora oficial de Jumping y alma de Tramp Fitness. Te hace saltar con una sonrisa."},
+ {n:"Alejandro Juárez",r:"Zumba",d:"Pone la música y el ritmo para que bailes de principio a fin."}],
+ ev:[
+ {f:"2026-11-28",n:"Clase especial de Jumping Box",t:"Clase especial"},
+ {f:"2026-12-12",n:"Última clase especial del año: Jumping, Zumba y Box",t:"Clase especial"},
+ {f:"2026-12-26",n:"Despedida de año",t:"Festejo"},
+ {f:"2027-02-13",n:"Certificación Jumping Box",t:"Certificación"},
+ {f:"2027-02-13",n:"Festejo aniversario Z F Hermanos Juárez",t:"Festejo"},
+ {f:"2027-02-14",n:"Certificación Jumping Box",t:"Certificación"}],
+ ex:[
+ ["Sentadilla","Piernas y glúteos","Pies al ancho de hombros, pecho arriba. Bajá llevando la cadera hacia atrás como si te sentaras, con las rodillas alineadas con los pies, y subí empujando el piso."],
+ ["Flexiones de brazos","Pecho, hombros y tríceps","Manos bajo los hombros y cuerpo en línea recta. Bajá el pecho controlando y subí sin hundir la cintura. Si es difícil, apoyá las rodillas."],
+ ["Plancha","Abdomen y core","Apoyá antebrazos y puntas de pie, cuerpo recto de cabeza a talones. Apretá abdomen y glúteos y respirá con calma."],
+ ["Zancadas","Piernas y equilibrio","Da un paso largo al frente y bajá hasta que ambas rodillas formen unos 90 grados. Empujá con el pie de adelante para volver."],
+ ["Burpees","Todo el cuerpo y cardio","Agachate, llevá los pies atrás, flexión, volvé los pies y saltá con los brazos arriba. Ideal para intervalos."],
+ ["Mountain climbers","Core y cardio","Desde posición de flexión, llevá las rodillas al pecho de forma alternada y rápida sin levantar la cadera."],
+ ["Peso muerto con kettlebell","Espalda baja, glúteos y femorales","Espalda recta, flexioná un poco las rodillas y llevá la cadera atrás para bajar la pesa. Subí empujando la cadera al frente."]],
+ planes:[
+ {n:"Clase de prueba",p:"Consultar",l:["Conocé el estudio","Elegí la clase que más te guste"]},
+ {n:"Plan mensual",p:"Consultar",l:["Clases según el plan elegido","Todas las modalidades del estudio"],pk:1},
+ {n:"Pase libre",p:"Consultar",l:["Más clases por semana","Combiná jumping, funcional y baile"]}],
+ faq:[
+ ["¿Necesito experiencia previa?","No. Las clases se adaptan a todos los niveles y los profes te acompañan desde el primer día."],
+ ["¿Qué tengo que llevar?","Ropa cómoda, zapatillas, una botella de agua y muchas ganas."],
+ ["¿Puedo probar antes de inscribirme?","Consultanos por WhatsApp por la clase de prueba."],
+ ["¿Hay clases para chicos?","Sí, tenemos clases de jumping para nenas y nenes. Escribinos y te contamos."],
+ ["¿Cómo me inscribo?","Completá el formulario de esta página o escribinos directo por WhatsApp."]]
+};
+/* ================================= */
+const $=s=>document.querySelector(s),wa=m=>`https://wa.me/${CFG.tel}?text=${encodeURIComponent(m)}`;
+const ico=(id)=>`<svg class="i"><use href="#s-${id}"/></svg>`;
+const soc=`<a class="wa" href="${wa('Hola! Quiero más información')}" target="_blank" rel="noopener">${ico('wa')}WhatsApp</a><a class="ig" href="${CFG.ig}" target="_blank" rel="noopener">${ico('ig')}Instagram</a><a class="tk" href="${CFG.tk}" target="_blank" rel="noopener">${ico('tk')}TikTok</a>`;
+$('#soc1').innerHTML=soc;$('#soc2').innerHTML=soc;
+$('#fab').href=wa('Hola! Quiero más información');
+$('#como').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CFG.lugar);
+$('#map').src='https://www.google.com/maps?q='+encodeURIComponent(CFG.lugar)+'&output=embed';
+$('#band').innerHTML=('JUMPING · JUMPING BOX · TRAMP FITNESS · FUNCIONAL · ZUMBA · G.A.P · AERÓBICA · ').repeat(6);
+function tabs(box,map,cb){box.innerHTML=Object.entries(map).map(([k,v],i)=>`<button data-k="${k}" aria-pressed="${i==0}">${v}</button>`).join('');box.onclick=e=>{const b=e.target.closest('button');if(!b)return;box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));cb(b.dataset.k)}}
+function clases(k='todas'){$('#clases-g').innerHTML=CFG.clases.filter(c=>k=='todas'||c.t==k).map(c=>{const bar=c.cupo?`<div class="bar" role="img" aria-label="${c.ins} de ${c.cupo} lugares"><b style="width:${Math.min(100,c.ins/c.cupo*100)}%"></b></div><small>${c.ins}/${c.cupo} inscriptos</small>`:'';return`<article class="card ${c.t=='baile'?'pk':''}"><h3>${c.n}</h3><p>${c.d}</p><span class="tag">${c.h}</span>${bar}<p style="margin-top:14px"><a class="btn" style="padding:8px 18px;font-size:.9rem" href="${wa('Hola! Quiero info sobre la clase de '+c.n)}" target="_blank" rel="noopener">Consultar</a></p></article>`}).join('')}
+tabs($('#ctabs'),CFG.tabs,clases);clases();
+$('#profes-g').innerHTML=CFG.profes.map(p=>`<article class="card prof ${p.star?'star':''}"><div class="mono">${p.n[0]}</div><h3>${p.n}</h3><p><b style="color:var(--y)">${p.r}</b></p><p style="margin-top:8px">${p.d}</p></article>`).join('');
+const hoy=new Date(new Date().toDateString()),fd=s=>new Date(s+'T00:00:00'),M=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+function evs(k='todos'){$('#ev').innerHTML=CFG.ev.filter(e=>k=='todos'||e.t==k).map(e=>{const d=fd(e.f);return`<tr class="${d<hoy?'past':''}"><td class="date">${d.getDate()}<small>${M[d.getMonth()]} ${d.getFullYear()}</small></td><td><b>${e.n}</b></td><td>${e.t}</td><td>${d<hoy?'Finalizado':`<a class="btn" style="padding:7px 16px;font-size:.9rem" target="_blank" rel="noopener" href="${wa('Hola! Quiero anotarme en: '+e.n+' ('+d.toLocaleDateString('es-AR')+')')}">Quiero ir</a>`}</td></tr>`}).join('')}
+const tipos=['todos',...new Set(CFG.ev.map(e=>e.t))];
+tabs($('#etabs'),Object.fromEntries(tipos.map(t=>[t,t=='todos'?'Todos':t])),evs);evs();
+const prox=CFG.ev.find(e=>fd(e.f)>=hoy);
+if(prox){const dd=Math.round((fd(prox.f)-hoy)/864e5);$('#next').hidden=false;$('#next').innerHTML=`<div>Lo próximo<br><b>${prox.n}</b></div><div><b>${dd==0?'¡Es hoy!':dd==1?'Falta 1 día':'Faltan '+dd+' días'}</b></div>`}
+$('#ex-g').innerHTML=CFG.ex.map(x=>`<details><summary>${x[0]}</summary><p><b style="color:var(--y)">Trabaja:</b> ${x[1]}</p><p>${x[2]}</p></details>`).join('');
+$('#plan-g').innerHTML=CFG.planes.map(p=>`<article class="card ${p.pk?'pk':''}"><h3>${p.n}</h3><div class="price">${p.p}</div><ul>${p.l.map(l=>`<li>${l}</li>`).join('')}</ul><a class="btn" target="_blank" rel="noopener" href="${wa('Hola! Quiero info sobre: '+p.n)}">Consultar valor</a></article>`).join('');
+$('#faq').innerHTML=CFG.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('#gal').innerHTML=[1,2,3,4,5,6,7].map(i=>`<img src="img/foto${i}.jpg" alt="Alumnos del estudio entrenando y posando en clase" loading="lazy">`).join('');
+$('#gal').onclick=e=>{if(e.target.tagName=='IMG'){$('#lb img').src=e.target.src;$('#lb').classList.add('on')}};
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+document.onkeydown=e=>{if(e.key=='Escape')$('#lb').classList.remove('on')};
+$('#rc').innerHTML='<option>No sé, quiero que me orienten</option>'+CFG.clases.map(c=>`<option>${c.n}</option>`).join('');
+$('#reg').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);open(wa(`Hola! Quiero sumarme al estudio.\nNombre: ${f.get('n')}\nEdad: ${f.get('e')}\nTeléfono: ${f.get('t')}\nClase de interés: ${f.get('c')}\nObjetivo: ${f.get('o')||'-'}`),'_blank')};
+$('#imc').onsubmit=e=>{e.preventDefault();const m=$('#kg').value,h=$('#cm').value/100,v=m/(h*h),c=v<18.5?'bajo peso':v<25?'peso normal':v<30?'sobrepeso':'obesidad';$('#imcr').textContent=`Tu IMC es ${v.toFixed(1)}: ${c}`};
+</script>
+</body>
+</html>
