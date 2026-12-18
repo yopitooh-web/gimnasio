@@ -72,7 +72,7 @@ td{padding:14px 16px;border-top:1px solid #2a2a2a}
 tr.past{opacity:.4}
 #ev tr:not(.past):hover td{background:#141414}
 .date{font:1.6rem/1 Anton;color:var(--y);white-space:nowrap}
-.date small{display:block;font:500 .8rem Barlow;color:var(--m)}
+.sub{color:var(--m);font-size:.92rem;font-weight:400;margin-top:3px;max-width:52ch}.date small{display:block;font:500 .8rem Barlow;color:var(--m)}
 .next{background:var(--p);border-radius:16px;padding:20px 24px;margin-bottom:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 .next b{font:1.7rem Anton}
 /* horarios */
@@ -257,7 +257,13 @@ const CFG={
  ev:[
  {f:"2026-11-28",n:"Clase especial de Jumping Box",t:"Clase especial"},
  {f:"2026-12-12",n:"Última clase especial del año: Jumping, Zumba y Box",t:"Clase especial"},
+ {f:"2026-12-18",n:"Muestra y reconocimiento de Artistas Solidarios UNT",d:"Viernes. Centro Cultural Eugenio Flavio Virla, 25 de Mayo 265, San Miguel de Tucumán. Recepción de profesores, artistas e invitados a las 18:00 hs. Inicio del acto institucional a las 19:00 hs.",t:"Muestra",x:1,m:"Centro Cultural Eugenio Flavio Virla, 25 de Mayo 265, San Miguel de Tucumán"},
+ {f:"2026-12-18",n:"Los profes viajan a Buenos Aires",d:"Ese día las clases se dan hasta las 20:00 hs.",t:"Aviso",x:1},
+ {f:"2026-12-20",n:"Grabación de coreo de Jumping Box",d:"Se graba en la Provincia de Buenos Aires.",t:"Grabación",x:1},
+ {f:"2026-12-22",n:"Horario especial de clases",d:"Ese día hay clases solo en los turnos de las 20:00 y 21:00 hs.",t:"Aviso",x:1},
+ {f:"2026-12-23",n:"Brindis Navideño",t:"Festejo"},
  {f:"2026-12-26",n:"Despedida de año",t:"Festejo"},
+ {f:"2026-12-30",n:"Brindis de Fin de Año",t:"Festejo"},
  {f:"2027-02-13",n:"Certificación Jumping Box",t:"Certificación"},
  {f:"2027-02-13",n:"Festejo aniversario Z F Hermanos Juárez",t:"Festejo"},
  {f:"2027-02-14",n:"Certificación Jumping Box",t:"Certificación"}],
@@ -304,7 +310,7 @@ function clases(k='todas'){$('#clases-g').innerHTML=CFG.clases.filter(c=>k=='tod
 tabs($('#ctabs'),CFG.tabs,clases);clases();
 $('#profes-g').innerHTML=CFG.profes.map(p=>`<article class="card prof ${p.star?'star':''}"><div class="mono">${p.n[0]}</div><h3>${p.n}</h3><p><b style="color:var(--y)">${p.r}</b></p><p style="margin-top:8px">${p.d}</p></article>`).join('');
 const hoy=new Date(new Date().toDateString()),fd=s=>new Date(s+'T00:00:00'),M=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
-function evs(k='todos'){$('#ev').innerHTML=CFG.ev.filter(e=>k=='todos'||e.t==k).map(e=>{const d=fd(e.f);return`<tr class="${d<hoy?'past':''}"><td class="date">${d.getDate()}<small>${M[d.getMonth()]} ${d.getFullYear()}</small></td><td><b>${e.n}</b></td><td>${e.t}</td><td>${d<hoy?'Finalizado':`<a class="btn" style="padding:7px 16px;font-size:.9rem" target="_blank" rel="noopener" href="${wa('Hola! Quiero anotarme en: '+e.n+' ('+d.toLocaleDateString('es-AR')+')')}">Quiero ir</a>`}</td></tr>`}).join('')}
+function evs(k='todos'){$('#ev').innerHTML=CFG.ev.filter(e=>k=='todos'||e.t==k).map(e=>{const d=fd(e.f);return`<tr class="${d<hoy?'past':''}"><td class="date">${d.getDate()}<small>${M[d.getMonth()]} ${d.getFullYear()}</small></td><td><b>${e.n}</b>${e.d?`<div class="sub">${e.d}</div>`:''}</td><td>${e.t}</td><td>${d<hoy?'Finalizado':e.m?`<a class="btn o" style="padding:7px 16px;font-size:.9rem" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.m)}">Ver lugar</a>`:e.x?'':`<a class="btn" style="padding:7px 16px;font-size:.9rem" target="_blank" rel="noopener" href="${wa('Hola! Quiero anotarme en: '+e.n+' ('+d.toLocaleDateString('es-AR')+')')}">Quiero ir</a>`}</td></tr>`}).join('')}
 const tipos=['todos',...new Set(CFG.ev.map(e=>e.t))];
 tabs($('#etabs'),Object.fromEntries(tipos.map(t=>[t,t=='todos'?'Todos':t])),evs);evs();
 const prox=CFG.ev.find(e=>fd(e.f)>=hoy);
